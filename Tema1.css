@@ -1,0 +1,42 @@
+.Titulo1 {
+    text-decoration: underline;
+    text-decoration-color: red;
+}
+.Romanos {
+    background-color: gold;
+    width: 352px;
+    height: 253px;
+}
+.Visigodos {
+    background-color: sienna;
+    width: 352px;
+    height: 292px;
+}
+.romanos {
+    font-family: Arial, Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    background-color: rgb(235, 145, 247);
+}
+.visigodos {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    background-color: rgb(213, 168, 255);
+}
+.Cuerpo {
+    background-color: rgb(255, 224, 248) ;
+}
+.Enlace1 {
+    font-weight: bold;
+}
+.Tabla1 {
+    background-color: white;
+    width: 280px;
+    text-align: center;
+}
+a:hover {
+    color: blueviolet;
+    cursor: default;
+}
+.bajada1 {
+    font-weight: bold;
+}

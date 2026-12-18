@@ -1,0 +1,25 @@
+.Titulo4 {
+    text-decoration: underline;
+    text-decoration-color: red;
+}
+
+.Descubrimiento {
+    font-family: Arial, Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    background-color: rgb(235, 145, 247);
+}
+
+.Cuerpo {
+    background-color: rgb(255, 224, 248) ;
+}
+.Enlace1 {
+    font-weight: bold;
+}
+
+a:hover {
+    color: blueviolet;
+    cursor: default;
+}
+.bajada4 {
+    font-weight: bold;
+}
